@@ -6,5 +6,5 @@
                 cpnBtn.innerHTML ="COPIED";
                 setTimeout(function(){
                     cpnBtn.innerHTML="COPY CODE";
-                }, 3000);
+                }, 5000);
             }
